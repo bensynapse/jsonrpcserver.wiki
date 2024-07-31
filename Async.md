@@ -1,5 +1,3 @@
-# Async
-
 Async dispatch is supported.
 
 ```python

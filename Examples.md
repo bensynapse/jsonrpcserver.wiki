@@ -1,8 +1,3 @@
-# Examples
-
-```{contents}
-```
-
 ## aiohttp
 
 ```{literalinclude} ../examples/aiohttp_server.py

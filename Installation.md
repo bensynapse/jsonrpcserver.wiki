@@ -1,5 +1,3 @@
-# Quickstart
-
 Create a `server.py`:
 
 ```python

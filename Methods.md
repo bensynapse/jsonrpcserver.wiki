@@ -1,5 +1,3 @@
-# Methods
-
 Methods are functions that can be called by a JSON-RPC request. To write one,
 decorate a function with `@method`:
 

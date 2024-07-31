@@ -1,5 +1,3 @@
-# Dispatch
-
 The `dispatch` function takes a JSON-RPC request, attempts to call a method and gives a
 JSON-RPC response.
 
