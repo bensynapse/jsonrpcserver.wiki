@@ -1,3 +1,10 @@
+## Quickstart
+
+Install jsonrpcserver:
+```python
+pip install jsonrpcserver
+```
+
 Create a `server.py`:
 
 ```python
