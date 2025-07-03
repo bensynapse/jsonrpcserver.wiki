@@ -1,6 +1,5 @@
-Asyncio server.
-
-Demonstrates processing a batch of 100 requests asynchronously with asyncio.
+Asyncio server, demonstrating the processing of a batch of 100 requests
+asynchronously with asyncio.
 
 ```py
 import asyncio
