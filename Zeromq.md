@@ -1,4 +1,6 @@
-"""ZeroMQ server"""
+ZeroMQ server.
+
+```py
 import zmq
 
 from jsonrpcserver import Result, Success, dispatch, method
@@ -17,3 +19,4 @@ if __name__ == "__main__":
     while True:
         request = socket.recv().decode()
         socket.send_string(dispatch(request))
+```

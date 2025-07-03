@@ -1,4 +1,6 @@
-"""SocketIO server"""
+SocketIO server.
+
+```py
 from flask import Flask, Request
 from flask_socketio import SocketIO, send  # type: ignore
 
@@ -23,3 +25,4 @@ def handle_message(request: Request) -> None:
 
 if __name__ == "__main__":
     socketio.run(app, port=5000)
+```

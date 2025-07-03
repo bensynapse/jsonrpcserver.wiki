@@ -1,7 +1,6 @@
-"""HTTPServer server
-
 Demonstrates using Python's builtin http.server module to serve JSON-RPC.
-"""
+
+```py
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 from jsonrpcserver import Result, Success, dispatch, method
@@ -30,3 +29,4 @@ class TestHttpServer(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     HTTPServer(("localhost", 5000), TestHttpServer).serve_forever()
+```

@@ -1,4 +1,6 @@
-"""FastAPI server"""
+FastAPI server.
+
+```py
 import uvicorn
 from fastapi import FastAPI, Request, Response
 
@@ -21,3 +23,4 @@ async def index(request: Request) -> Response:
 
 if __name__ == "__main__":
     uvicorn.run(app, port=5000)
+```

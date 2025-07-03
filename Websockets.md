@@ -1,4 +1,9 @@
-"""Websockets server"""
+Websockets server.
+
+> ⚠️ Possibly outdated, the websockets library's usage has changed since this was
+> written. Edits appreciated.
+
+```py
 import asyncio
 
 from websockets.server import WebSocketServerProtocol, serve
@@ -21,3 +26,4 @@ async def main(websocket: WebSocketServerProtocol, _: str) -> None:
 start_server = serve(main, "localhost", 5000)
 asyncio.get_event_loop().run_until_complete(start_server)
 asyncio.get_event_loop().run_forever()
+```

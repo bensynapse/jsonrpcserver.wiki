@@ -1,4 +1,6 @@
-"""AioZMQ server"""
+Aiozmq server.
+
+```py
 import asyncio
 
 import aiozmq  # type: ignore
@@ -25,3 +27,4 @@ async def main() -> None:
 if __name__ == "__main__":
     asyncio.set_event_loop_policy(aiozmq.ZmqEventLoopPolicy())
     asyncio.get_event_loop().run_until_complete(main())
+```

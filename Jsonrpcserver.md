@@ -1,7 +1,6 @@
-"""Jsonrpcserver server.
-
 Uses jsonrpcserver's built-in "serve" function.
-"""
+
+```py
 from jsonrpcserver import Result, Success, method, serve
 
 
@@ -13,3 +12,4 @@ def ping() -> Result:
 
 if __name__ == "__main__":
     serve()
+```

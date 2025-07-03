@@ -1,4 +1,6 @@
-"""Werkzeug server"""
+Werkzeug server.
+
+```py
 from werkzeug.serving import run_simple
 from werkzeug.wrappers import Request, Response
 
@@ -19,3 +21,4 @@ def application(request: Request) -> Response:
 
 if __name__ == "__main__":
     run_simple("localhost", 5000, application)
+```

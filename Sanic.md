@@ -1,4 +1,9 @@
-"""Sanic server"""
+Sanic server.
+
+> I beleive Sanic was completely reubilt since this example was written, so it
+> may no longer be valid.
+
+```py
 from sanic import Sanic
 from sanic.request import Request
 from sanic.response import HTTPResponse, json
@@ -22,3 +27,4 @@ async def test(request: Request) -> HTTPResponse:
 
 if __name__ == "__main__":
     app.run(port=5000)
+```

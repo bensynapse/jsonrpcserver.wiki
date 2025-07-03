@@ -1,4 +1,6 @@
-"""Flask server"""
+Flask server.
+
+```py
 from flask import Flask, Response, request
 
 from jsonrpcserver import Result, Success, dispatch, method
@@ -22,3 +24,4 @@ def index() -> Response:
 
 if __name__ == "__main__":
     app.run()
+```

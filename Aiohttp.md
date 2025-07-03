@@ -1,4 +1,4 @@
-# AioHTTP server
+Aiohttp server.
 
 ```py
 from aiohttp import web

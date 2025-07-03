@@ -1,4 +1,6 @@
-"""Tornado server"""
+Tornado server.
+
+```py
 from typing import Awaitable, Optional
 
 from tornado import ioloop, web
@@ -31,3 +33,4 @@ app = web.Application([(r"/", MainHandler)])
 if __name__ == "__main__":
     app.listen(5000)
     ioloop.IOLoop.current().start()
+```

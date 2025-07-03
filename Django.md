@@ -1,4 +1,6 @@
-"""Django server"""
+Django server.
+
+```py
 from django.http import HttpRequest, HttpResponse  # type: ignore
 from django.views.decorators.csrf import csrf_exempt  # type: ignore
 
@@ -17,3 +19,4 @@ def jsonrpc(request: HttpRequest) -> HttpResponse:
     return HttpResponse(
         dispatch(request.body.decode()), content_type="application/json"
     )
+```

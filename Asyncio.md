@@ -1,4 +1,8 @@
-"""Demonstrates processing a batch of 100 requests asynchronously with asyncio."""
+Asyncio server.
+
+Demonstrates processing a batch of 100 requests asynchronously with asyncio.
+
+```py
 import asyncio
 import json
 
@@ -22,3 +26,4 @@ if __name__ == "__main__":
         [{"jsonrpc": "2.0", "method": "sleep_", "id": 1} for _ in range(100)]
     )
     asyncio.get_event_loop().run_until_complete(handle(request))
+```
