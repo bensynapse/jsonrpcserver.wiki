@@ -1,4 +1,6 @@
-"""AioHTTP server"""
+# AioHTTP server
+
+```py
 from aiohttp import web
 
 from jsonrpcserver import Result, Success, async_dispatch, method
@@ -22,3 +24,4 @@ app.router.add_post("/", handle)
 
 if __name__ == "__main__":
     web.run_app(app, port=5000)
+```
