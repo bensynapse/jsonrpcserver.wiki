@@ -26,3 +26,5 @@ def handle_message(request: Request) -> None:
 if __name__ == "__main__":
     socketio.run(app, port=5000)
 ```
+
+Reference: [JSON-RPC in flask_socketio](https://explodinglabs.github.io/jsonrpc/flask-socketio).
