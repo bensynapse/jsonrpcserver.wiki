@@ -1,6 +1,6 @@
 Websockets server.
 
-> ⚠️ Possibly outdated, the websockets library's usage has changed since this was
+> ⚠️ Possibly outdated, the Websockets library's usage has changed since this was
 > written. Edits appreciated.
 
 ```py
@@ -27,3 +27,5 @@ start_server = serve(main, "localhost", 5000)
 asyncio.get_event_loop().run_until_complete(start_server)
 asyncio.get_event_loop().run_forever()
 ```
+
+Reference: [JSON-RPC in Websockets](https://explodinglabs.github.io/jsonrpc/websockets).
