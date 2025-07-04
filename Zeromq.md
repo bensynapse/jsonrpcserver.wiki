@@ -20,3 +20,5 @@ if __name__ == "__main__":
         request = socket.recv().decode()
         socket.send_string(dispatch(request))
 ```
+
+Reference: [JSON-RPC in ZeroMQ](https://explodinglabs.github.io/jsonrpc/zeromq).
