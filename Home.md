@@ -1,6 +1,4 @@
-# Jsonrpcserver Examples
+# Welcome to the Jsonrpcserver Community Wiki
 
-This is a collection of Jsonrpcserver examples using various frameworks,
+This is a collection of Jsonrpcserver code using various frameworks,
 libraries and transport protocols.
-
-Use the sidebar to read through the wiki.
