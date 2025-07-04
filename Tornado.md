@@ -34,3 +34,5 @@ if __name__ == "__main__":
     app.listen(5000)
     ioloop.IOLoop.current().start()
 ```
+
+Reference: [JSON-RPC in Tornado](https://explodinglabs.github.io/jsonrpc/tornado).
