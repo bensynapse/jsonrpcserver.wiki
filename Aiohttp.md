@@ -26,4 +26,4 @@ if __name__ == "__main__":
     web.run_app(app, port=5000)
 ```
 
-See also: [JSON-RPC in Aiohttp](https://explodinglabs.github.io/jsonrpc/aiohttp).
+Reference: [JSON-RPC in Aiohttp](https://explodinglabs.github.io/jsonrpc/aiohttp).
