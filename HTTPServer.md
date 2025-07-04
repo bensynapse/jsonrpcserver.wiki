@@ -31,4 +31,4 @@ if __name__ == "__main__":
     HTTPServer(("localhost", 5000), TestHttpServer).serve_forever()
 ```
 
-Reference: [JSON-RPC in http.server](https://explodinglabs.github.io/jsonrpc/httpserver).
+Reference: [JSON-RPC in HTTPServer](https://explodinglabs.github.io/jsonrpc/httpserver).
