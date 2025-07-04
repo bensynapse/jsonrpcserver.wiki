@@ -25,3 +25,5 @@ app.router.add_post("/", handle)
 if __name__ == "__main__":
     web.run_app(app, port=5000)
 ```
+
+See [blog post](https://explodinglabs.github.io/jsonrpc/aiohttp).
