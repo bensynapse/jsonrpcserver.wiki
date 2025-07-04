@@ -1,6 +1,6 @@
 Sanic server.
 
-> I beleive Sanic was completely reubilt since this example was written, so it
+> ⚠️ Sanic was completely rebuilt since this example was written, so it
 > may no longer be valid.
 
 ```py
@@ -28,3 +28,5 @@ async def test(request: Request) -> HTTPResponse:
 if __name__ == "__main__":
     app.run(port=5000)
 ```
+
+Reference: [JSON-RPC in Sanic](https://explodinglabs.github.io/jsonrpc/sanic).
