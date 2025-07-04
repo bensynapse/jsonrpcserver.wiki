@@ -25,3 +25,5 @@ def index() -> Response:
 if __name__ == "__main__":
     app.run()
 ```
+
+Reference: [JSON-RPC in Flask](https://explodinglabs.github.io/jsonrpc/flask).
