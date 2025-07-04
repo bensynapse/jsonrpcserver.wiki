@@ -1,7 +1,6 @@
 Sanic server.
 
-> ⚠️ Sanic was completely rebuilt since this example was written, so it
-> may no longer be valid.
+> ⚠️ Possibly invalid – Sanic was completely rebuilt after this was written.
 
 ```py
 from sanic import Sanic
