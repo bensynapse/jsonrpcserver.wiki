@@ -21,7 +21,7 @@ if __name__ == "__main__":
         socket.send_string(dispatch(request))
 ```
 
-ZeroMQ Async server:
+Async usage:
 
 ```python
 import asyncio
