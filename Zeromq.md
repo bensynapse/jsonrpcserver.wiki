@@ -54,5 +54,5 @@ if __name__ == "__main__":
 
 References:
 
-- [JSON-RPC in ZeroMQ](https://explodinglabs.github.io/jsonrpc/zeromq).
-- [JSON-RPC in ZeroMQ Async](https://explodinglabs.github.io/jsonrpc/zeromq-async).
+- [JSON-RPC in ZeroMQ](https://explodinglabs.com/posts/jsonrpc/zeromq).
+- [JSON-RPC in ZeroMQ Async](https://explodinglabs.com/posts/jsonrpc/zeromq-async).

@@ -25,4 +25,4 @@ if __name__ == "__main__":
     uvicorn.run(app, port=5000)
 ```
 
-Reference: [JSON-RPC in Fast API](https://explodinglabs.github.io/jsonrpc/fastapi).
+Reference: [JSON-RPC in Fast API](https://explodinglabs.com/posts/jsonrpc/fastapi).

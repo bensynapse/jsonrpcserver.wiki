@@ -21,4 +21,4 @@ def jsonrpc(request: HttpRequest) -> HttpResponse:
     )
 ```
 
-Reference: [JSON-RPC in Django](https://explodinglabs.github.io/jsonrpc/django).
+Reference: [JSON-RPC in Django](https://explodinglabs.com/posts/jsonrpc/django).

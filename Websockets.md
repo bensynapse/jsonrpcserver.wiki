@@ -28,4 +28,4 @@ asyncio.get_event_loop().run_until_complete(start_server)
 asyncio.get_event_loop().run_forever()
 ```
 
-Reference: [JSON-RPC in Websockets](https://explodinglabs.github.io/jsonrpc/websockets).
+Reference: [JSON-RPC in Websockets](https://explodinglabs.com/posts/jsonrpc/websockets).

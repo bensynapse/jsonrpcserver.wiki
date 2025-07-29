@@ -28,4 +28,4 @@ if __name__ == "__main__":
     app.run(port=5000)
 ```
 
-Reference: [JSON-RPC in Sanic](https://explodinglabs.github.io/jsonrpc/sanic).
+Reference: [JSON-RPC in Sanic](https://explodinglabs.com/posts/jsonrpc/sanic).

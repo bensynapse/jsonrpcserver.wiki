@@ -23,4 +23,4 @@ if __name__ == "__main__":
     run_simple("localhost", 5000, application)
 ```
 
-Reference: [JSON-RPC in Werkzeug](https://explodinglabs.github.io/jsonrpc/werkzeug).
+Reference: [JSON-RPC in Werkzeug](https://explodinglabs.com/posts/jsonrpc/werkzeug).
